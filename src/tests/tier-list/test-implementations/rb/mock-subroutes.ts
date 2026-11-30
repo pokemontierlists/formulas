@@ -2,7 +2,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -10,7 +10,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -18,7 +18,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'ltSurge',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -26,7 +26,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'erika',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -34,7 +34,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'silphCoRival',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -42,7 +42,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'koga',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -50,7 +50,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'sabrina',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -58,7 +58,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'blaine',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -66,7 +66,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -74,7 +74,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'route22Rival',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -82,7 +82,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'lorelei',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -90,7 +90,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -98,7 +98,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'agatha',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -106,7 +106,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'lance',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -114,7 +114,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_NO_TMS',
 		trainer: 'champion',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -122,7 +122,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -130,7 +130,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -138,7 +138,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'ltSurge',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -146,7 +146,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'erika',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -154,7 +154,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'silphCoRival',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -162,7 +162,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'koga',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -170,7 +170,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'sabrina',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -178,7 +178,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'blaine',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -186,7 +186,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -194,7 +194,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'route22Rival',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -202,7 +202,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'lorelei',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -210,7 +210,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -218,7 +218,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'agatha',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -226,7 +226,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'lance',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -234,7 +234,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_BODY_SLAM',
 		trainer: 'champion',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -242,7 +242,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -250,7 +250,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -258,7 +258,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'ltSurge',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -266,7 +266,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'erika',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -274,7 +274,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'silphCoRival',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -282,7 +282,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'koga',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -290,7 +290,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'sabrina',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -298,7 +298,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'blaine',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -306,7 +306,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -314,7 +314,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'route22Rival',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -322,7 +322,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'lorelei',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -330,7 +330,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -338,7 +338,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'agatha',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -346,7 +346,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'lance',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -354,7 +354,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_TAKE_DOWN',
 		trainer: 'champion',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -362,7 +362,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -370,7 +370,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -378,7 +378,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'ltSurge',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -386,7 +386,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'erika',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -394,7 +394,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'silphCoRival',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -402,7 +402,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'koga',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -410,7 +410,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'sabrina',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -418,7 +418,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'blaine',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -426,7 +426,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -434,7 +434,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'route22Rival',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -442,7 +442,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'lorelei',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -450,7 +450,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -458,7 +458,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'agatha',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -466,7 +466,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'lance',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -474,7 +474,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_DOUBLE_EDGE',
 		trainer: 'champion',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -482,7 +482,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -490,7 +490,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -498,7 +498,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'ltSurge',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -506,7 +506,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'erika',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -514,7 +514,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'silphCoRival',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -522,7 +522,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'koga',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -530,7 +530,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'sabrina',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -538,7 +538,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'blaine',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -546,7 +546,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -554,7 +554,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'route22Rival',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -562,7 +562,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'lorelei',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -570,7 +570,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -578,7 +578,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'agatha',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -586,7 +586,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'lance',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -594,7 +594,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'champion',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -602,7 +602,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_HYPER_BEAM',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -610,7 +610,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_HYPER_BEAM',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -618,7 +618,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_HYPER_BEAM',
 		trainer: 'ltSurge',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -626,7 +626,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_HYPER_BEAM',
 		trainer: 'erika',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -666,7 +666,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_HYPER_BEAM',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -690,7 +690,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_HYPER_BEAM',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: true,
@@ -722,7 +722,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_DOUBLE_EDGE',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -730,7 +730,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_DOUBLE_EDGE',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -738,7 +738,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_DOUBLE_EDGE',
 		trainer: 'ltSurge',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -786,7 +786,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_DOUBLE_EDGE',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -810,7 +810,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_DOUBLE_EDGE',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -842,7 +842,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_BODY_SLAM',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -850,7 +850,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_BODY_SLAM',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -858,7 +858,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_BODY_SLAM',
 		trainer: 'ltSurge',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -906,7 +906,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_BODY_SLAM',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -930,7 +930,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'BULBASAUR_WITH_BODY_SLAM',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'bulbasaur',
 		excluded: false,
@@ -962,7 +962,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'brock',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -970,7 +970,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -978,7 +978,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'misty',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -986,7 +986,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'ltSurge',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -994,7 +994,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'erika',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1002,7 +1002,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'erika',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1010,7 +1010,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'silphCoRival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1018,7 +1018,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'koga',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1026,7 +1026,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'sabrina',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1034,7 +1034,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1042,7 +1042,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1050,7 +1050,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'route22Rival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1058,7 +1058,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'lorelei',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1066,7 +1066,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1074,7 +1074,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'agatha',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1082,7 +1082,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1090,7 +1090,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_NO_TMS',
 		trainer: 'champion',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1098,7 +1098,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'brock',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1106,7 +1106,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1114,7 +1114,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'misty',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1122,7 +1122,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'ltSurge',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1130,7 +1130,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'erika',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1138,7 +1138,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'erika',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1146,7 +1146,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'silphCoRival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1154,7 +1154,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'koga',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1162,7 +1162,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'sabrina',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1170,7 +1170,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1178,7 +1178,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1186,7 +1186,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'route22Rival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1194,7 +1194,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'lorelei',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1202,7 +1202,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1210,7 +1210,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'agatha',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1218,7 +1218,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1226,7 +1226,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_DIG',
 		trainer: 'champion',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1234,7 +1234,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'brock',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1242,7 +1242,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1250,7 +1250,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'misty',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1258,7 +1258,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'ltSurge',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1266,7 +1266,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'erika',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1274,7 +1274,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'erika',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1282,7 +1282,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'silphCoRival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1290,7 +1290,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'koga',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1298,7 +1298,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'sabrina',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1306,7 +1306,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1314,7 +1314,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1322,7 +1322,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'route22Rival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1330,7 +1330,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'lorelei',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1338,7 +1338,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1346,7 +1346,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'agatha',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1354,7 +1354,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1362,7 +1362,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE',
 		trainer: 'champion',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1370,7 +1370,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'brock',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1378,7 +1378,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1386,7 +1386,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'misty',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1394,7 +1394,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'ltSurge',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1402,7 +1402,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'erika',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1410,7 +1410,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'erika',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1418,7 +1418,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'silphCoRival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1426,7 +1426,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'koga',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1434,7 +1434,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'sabrina',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1442,7 +1442,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1450,7 +1450,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1458,7 +1458,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'route22Rival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1466,7 +1466,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'lorelei',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1474,7 +1474,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1482,7 +1482,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'agatha',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1490,7 +1490,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1498,7 +1498,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_DIG',
 		trainer: 'champion',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1506,7 +1506,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'brock',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1514,7 +1514,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1522,7 +1522,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'misty',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1530,7 +1530,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'ltSurge',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1546,7 +1546,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'erika',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1554,7 +1554,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'silphCoRival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1562,7 +1562,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'koga',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1570,7 +1570,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'sabrina',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1578,7 +1578,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1586,7 +1586,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1594,7 +1594,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'route22Rival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1602,7 +1602,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'lorelei',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1610,7 +1610,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1618,7 +1618,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'agatha',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1626,7 +1626,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1634,7 +1634,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_AND_HYPER_BEAM',
 		trainer: 'champion',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1642,7 +1642,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'brock',
-		score: 2.0,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1650,7 +1650,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1658,7 +1658,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'misty',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1666,7 +1666,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'ltSurge',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1674,7 +1674,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'erika',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1682,7 +1682,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'erika',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 1,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1690,7 +1690,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'silphCoRival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: true,
@@ -1698,7 +1698,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'koga',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1706,7 +1706,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'sabrina',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1714,7 +1714,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1722,7 +1722,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1730,7 +1730,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'route22Rival',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1738,7 +1738,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'lorelei',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1746,7 +1746,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'bruno',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1754,7 +1754,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'agatha',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1762,7 +1762,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1770,7 +1770,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CHARMANDER_WITH_SWORDS_DANCE_HYPER_BEAM_AND_DIG',
 		trainer: 'champion',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'charmander',
 		excluded: false,
@@ -1778,7 +1778,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1786,7 +1786,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1794,7 +1794,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'ltSurge',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1802,7 +1802,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'erika',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1810,7 +1810,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'silphCoRival',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1818,7 +1818,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'koga',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1826,7 +1826,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'sabrina',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1834,7 +1834,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1842,7 +1842,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1850,7 +1850,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'route22Rival',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1858,7 +1858,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'lorelei',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1866,7 +1866,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1874,7 +1874,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'agatha',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1882,7 +1882,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'lance',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1890,7 +1890,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_NO_TMS',
 		trainer: 'champion',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1898,7 +1898,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'brock',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1906,7 +1906,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'misty',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1914,7 +1914,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'ltSurge',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1922,7 +1922,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'erika',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1930,7 +1930,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'silphCoRival',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1938,7 +1938,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'koga',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1946,7 +1946,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'sabrina',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1954,7 +1954,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'blaine',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1962,7 +1962,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1970,7 +1970,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'route22Rival',
-		score: 4.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1978,7 +1978,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'lorelei',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1986,7 +1986,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -1994,7 +1994,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'agatha',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -2002,7 +2002,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'lance',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -2010,7 +2010,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'SQUIRTLE_WITH_ICE_BEAM',
 		trainer: 'champion',
-		score: 4.5,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'squirtle',
 		excluded: false,
@@ -2018,7 +2018,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'brock',
-		score: 0.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2026,7 +2026,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: true,
@@ -2034,7 +2034,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'misty',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2042,7 +2042,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'ltSurge',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2050,7 +2050,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'erika',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2058,7 +2058,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'silphCoRival',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2066,7 +2066,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'koga',
-		score: 2.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2074,7 +2074,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'sabrina',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2082,7 +2082,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'blaine',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2090,7 +2090,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2098,7 +2098,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'route22Rival',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2106,7 +2106,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'lorelei',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2114,7 +2114,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2122,7 +2122,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'agatha',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2130,7 +2130,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'lance',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2138,7 +2138,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_NO_TMS',
 		trainer: 'champion',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2146,7 +2146,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'brock',
-		score: 0.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2154,7 +2154,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'brock',
-		score: 3.0,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: true,
@@ -2162,7 +2162,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'misty',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2170,7 +2170,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'ltSurge',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2178,7 +2178,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'erika',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2186,7 +2186,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'silphCoRival',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2194,7 +2194,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'koga',
-		score: 3.5,
+		score: 2,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2202,7 +2202,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'sabrina',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2210,7 +2210,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'blaine',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2218,7 +2218,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'giovanni',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2226,7 +2226,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'route22Rival',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2234,7 +2234,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'lorelei',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2242,7 +2242,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'bruno',
-		score: 5.0,
+		score: 3,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2250,7 +2250,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'agatha',
-		score: 1.5,
+		score: 1,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2258,7 +2258,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'lance',
-		score: 1.0,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,
@@ -2266,7 +2266,7 @@ export const mockSubroutes = [
 	{
 		routeId: 'CATERPIE_WITH_PSYCHIC',
 		trainer: 'champion',
-		score: 0.5,
+		score: 0,
 		healingItemsCount: 0,
 		pokemonId: 'caterpie',
 		excluded: false,

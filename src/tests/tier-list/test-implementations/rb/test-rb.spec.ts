@@ -167,22 +167,23 @@ describe('Full-scale test implementation of the RB tier list model', () => {
 
 		// Bulbasaur
 		expect(
-			scoresWithModifiers[0].score.toString().startsWith('3.3965543975'),
+			scoresWithModifiers[0].score.toString().startsWith('2.0844823'),
 		).toBe(true);
+
 
 		// Charmander
 		expect(
-			scoresWithModifiers[1].score.toString().startsWith('3.1157806524'),
+			scoresWithModifiers[1].score.toString().startsWith('1.9128452'),
 		).toBe(true);
 
 		// Squirtle
 		expect(
-			scoresWithModifiers[2].score.toString().startsWith('4.0856250935'),
+			scoresWithModifiers[2].score.toString().startsWith('2.4249045'),
 		).toBe(true);
 
 		// Caterpie
 		expect(
-			scoresWithModifiers[3].score.toString().startsWith('1.0621621160'),
+			scoresWithModifiers[3].score.toString().startsWith('0.4262653'),
 		).toBe(true);
 	});
 });

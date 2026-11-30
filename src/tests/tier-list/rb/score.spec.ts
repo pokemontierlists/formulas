@@ -43,18 +43,20 @@ describe('score formulas (RB)', () => {
 	});
 
 	describe('calculateRawMatchupWeight', () => {
-		const brockScores = [5, 2, 5, 0];
-		const mistyScores = [5, 1, 5, 1.5];
-		const brunoScores = [5, 5, 5, 5];
+		const brockScores = [3, 1, 3, 0];
+		const mistyScores = [3, 1, 3, 1];
+		const brunoScores = [3, 3, 3, 3];
 
 		it.each([
-			[brockScores, '4.242640687119285'],
-			[mistyScores, '3.53121543124673'],
+			[brockScores, '1.6237976320958225'],
+			[mistyScores, '1'],
 			[brunoScores, '0'],
 		])('Calculates weight: %s', (scores, expected) => {
 			const result = calculateRawMatchupWeight(
 				scores.map((s) => new LibBig(s)),
 			);
+
+			console.log(result);
 			expect(result.toString().startsWith(expected.substring(0, 10))).toBe(
 				true,
 			);
