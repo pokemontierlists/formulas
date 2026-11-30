@@ -170,7 +170,6 @@ describe('Full-scale test implementation of the RB tier list model', () => {
 			scoresWithModifiers[0].score.toString().startsWith('2.0844823'),
 		).toBe(true);
 
-
 		// Charmander
 		expect(
 			scoresWithModifiers[1].score.toString().startsWith('1.9128452'),
